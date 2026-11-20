@@ -12,7 +12,7 @@ This repo exists to exercise the SurfWise GitHub connector end to end. The data 
 | Pull requests | open, merged, closed-unmerged | #11 open, #5 merged, #10 closed |
 | PR comments | 2 on #11 | review-style comments |
 | Cross references | Fixes/Closes/Refs | PRs reference their issues |
-| Security advisories | draft, critical/high/medium | GHSA-8677-5prr-9628, GHSA-8j5x-xrx5-q8qx, GHSA-8rhp-22hm-v7g6; pip + npm ecosystems with version ranges |
+| Security advisories | published, critical/high/medium | GHSA-8677-5prr-9628, GHSA-8j5x-xrx5-q8qx, GHSA-8rhp-22hm-v7g6; pip + npm ecosystems with version ranges |
 | Code | Python, JavaScript, Markdown | `src/`, `tests/`, `docs/` |
 | Wiki | this wiki | pages + sidebar |
 
